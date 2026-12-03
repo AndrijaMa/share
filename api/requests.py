@@ -1,8 +1,8 @@
 import os
 import requests
 
-PAT = ""  # don't hardcode the token
-RUNTIME_URL = "https://of2--sfseeurope-ie-demo99.snowflakecomputing.app/demo-100/nifi-api"
+PAT = ""  
+RUNTIME_URL = "https://<ingress-host>/<runtime-key>/nifi-api"
 
 def get_session(pat: str) -> requests.Session:
     s = requests.Session()
