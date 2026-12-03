@@ -2,8 +2,7 @@ import os
 
 import nipyapi
 
-PAT = ""  # don't hardcode the token
-
+PAT = "" 
 # NiFi API base = DESCRIBE OPENFLOW RUNTIME server_url with /nifi/ -> /nifi-api
 RUNTIME_URL = "https://<ingress-host>/<runtime-key>/nifi-api"
 
